@@ -1,0 +1,39 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+
+    <title>Learning JavaScript </title>
+    <style>
+        .my-button{
+         border-radius: 15px ;
+         padding:4px 50px 4px 50px;
+         text-align: center;
+        }
+    #but1{
+        background-color: lightgreen;
+        border: none;
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+    #but2{
+        background-color: lightblue;
+        border-radius: 10px;
+    }
+    </style>
+    <script>
+        alert('Welcome to my page');
+        function clickMe(){
+            document.getElementById('but1').innerHTML='Add to Bag<sup>1</sup>';
+        }
+        function check(){
+            // document.getElementById('but2').style.color='pink';
+            document.getElementById('but2').innerHTML='Check your WishList';
+        }
+    </script>
+ </head>
+ <body>
+    <button  id="but1" class="my-button" onclick="clickMe()">Add to Bag</button>
+    <button id="but2" class="my-button" onclick="check()">❤️WISHLIST</button>
+    <p>This is my first javascript practice set</p>
+ </body>
+ </html>

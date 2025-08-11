@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Myntra</title>
+<style>
+    .button{
+   margin: 10px;
+  padding: 8px;
+  border-radius: 15px;
+  padding-left: 30px;
+  padding-right: 30px;
+  border: 3px solid;
+    }
+    #button-1 , #button-3
+{
+  background-color:#8adf90;
+  border: 0;
+}
+</style>
+<script>
+    let a=0;
+    document.querySelector('#bag-summary').innerHTML('Your Bag has 0 items');
+    function addToBag(){
+        a+=1;
+  document.querySelector('#bag-summary').innerHTML='Your Bag has '+a+' items';
+    }
+    function moveToWishList(){
+        a-=1;
+          document.querySelector('#bag-summary').innerHTML='Your Bag has '+a+' items';
+    }
+    function addItem(){
+        a+=2;
+          document.querySelector('#bag-summary').innerHTML='Your Bag has '+a+' items';
+    }
+</script>
+</head>
+<body>
+ <button onclick="addToBag()"  id="button-1" class="button">Add to Bag</button>
+ <button onclick="moveToWishList()" id="button-2" class="button">MOVE TO WISHLIST</button>
+ <button onclick="addItem()" id="button-3" class="button">Add 1+1 sale item</button>
+ <h1 id="bag-summary">Your bag has 0 items</h1>
+</body>
+</html> 

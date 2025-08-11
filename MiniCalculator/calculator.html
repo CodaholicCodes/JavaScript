@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My Calculator</title>
+    <link rel="stylesheet" href="/MiniCalculator/styles.css">
+</head>
+<body>
+    <div class="container">
+        
+        <div class="display"> 0</div>
+        <button onclick="
+        displaytext='';
+        document.querySelector('.display').innerHTML='';
+        " class="calc-button">C</button>
+        <button onclick="
+        displaytext+='1';
+        document.querySelector('.display').innerText=displaytext;" class="calc-button">1</button>
+        <button onclick="
+        displaytext+='2';
+        document.querySelector('.display').innerText=displaytext;"  class="calc-button">2</button>
+        <button onclick="
+        displaytext+='+';
+        document.querySelector('.display').innerText=displaytext;"  class="calc-button">+</button>
+        <button onclick="
+        displaytext+='3';
+        document.querySelector('.display').innerText=displaytext;"  class="calc-button">3</button>
+        <button onclick="
+        displaytext+='4';
+        document.querySelector('.display').innerText=displaytext;"  class="calc-button">4</button>
+        <button onclick="
+        displaytext+='-';
+        document.querySelector('.display').innerText=displaytext;"  class="calc-button">-</button>
+        <button onclick="
+        displaytext+='5';
+        document.querySelector('.display').innerText=displaytext;"  class="calc-button">5</button>
+        <button onclick="
+        displaytext+='6';
+        document.querySelector('.display').innerText=displaytext;"  class="calc-button">6</button>
+        <button onclick="
+        displaytext+='*';
+        document.querySelector('.display').innerText=displaytext;"  class="calc-button">*</button>
+        <button onclick="
+        displaytext+='7';
+        document.querySelector('.display').innerText=displaytext;"   class="calc-button">7</button>
+        <button onclick="
+        displaytext+='8';
+        document.querySelector('.display').innerText=displaytext;"   class="calc-button">8</button>
+        <button onclick="
+        displaytext+='/';
+        document.querySelector('.display').innerText=displaytext;"  class="calc-button">/</button>
+        <button  onclick="
+        let finalValue=eval(displaytext);
+        displaytext=finalValue;
+        document.querySelector('.display').innerText=displaytext;
+        " 
+        class="calc-button">=</button>
+        <button onclick="
+        displaytext+='9';
+        document.querySelector('.display').innerText=displaytext;"  class="calc-button">9</button>
+        <button onclick="
+        displaytext+='0';
+        document.querySelector('.display').innerText=displaytext;"  class="calc-button">0</button>
+        <button onclick="
+        displaytext+='.';
+        document.querySelector('.display').innerText=displaytext;"  class="calc-button">.</button>
+        docum
+    
+    </div>
+    <script>
+        let displaytext='';
+        document.querySelector('.display').innerText=displaytext;
+    </script>
+</body>
+</html>

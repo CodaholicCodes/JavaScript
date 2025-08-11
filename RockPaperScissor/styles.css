@@ -1,0 +1,55 @@
+.my-button{
+    height: 50px;
+    width: 150px;
+    margin: 10px;
+    background-color: rgb(18, 231, 14);
+    font-size: 15px;
+    color: whitesmoke;
+    font-weight: 800;
+    border-radius: 8px;
+    border: 3px solid black;
+}
+.my-button:hover{
+    background-color: rgb(47, 255, 57);
+}
+.my-button:active{
+    
+    background-color: red;
+}
+h1{
+
+    border: 2px solid red;
+    background-color: yellow;
+    align-items: center;
+    text-align: center;
+    font-weight: 500;
+    font-family:cursive ;
+}
+body{
+    align-items: center;
+    background-color: gray;
+}
+.clicked{
+    background-color: aquamarine;
+}
+#res{
+    background-color: aqua;
+   font-size: 30px;
+   display: inline-block;
+   border:2px solid  red;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#score{
+    font-size: 15px;
+
+}
+.reset-button{
+     height: 50px;
+    width: 150px;
+    margin: 10px;
+    background-color: red;
+    color: whitesmoke;
+    font-size: 15px;
+    font-weight:800;
+    border-radius: 15px;
+}
